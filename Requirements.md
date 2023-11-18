@@ -33,7 +33,7 @@ As a... | I want to... | so that | Priority
 -- | -- | -- | --
 reviewer and author | easily identify the status of a google document | I know which documents need review or revision | 1
 contributor | see the most recent draft version of a published google document | so that I can modify or make suggestions to the revision and get the most up to date version | 4
-reviewer and authorcontributor | view web version of the most recent draft of a published Google  document | I can review the appearanceSee the document in a format I am used to | 3
+reviewer and authorcontributor | view web version of the most recent draft of a published Google  document | I can review how it will appear to others and see the document in a format I am used to | 3
 contributor | search draft versions of Google documents | I can find added information not yet published | 4
 
 
